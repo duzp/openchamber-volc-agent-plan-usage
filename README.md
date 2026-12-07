@@ -52,7 +52,7 @@ POST https://ark.cn-beijing.volcengineapi.com/?Action=GetAFPUsage&Version=2024-0
 
 ## 安装
 
-### 1. 获取源码
+### 1. 获取源码或下载拓展zip
 
 ```bash
 git clone https://github.com/duzp/openchamber-volc-agent-plan-usage.git
